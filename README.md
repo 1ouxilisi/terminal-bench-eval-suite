@@ -1,5 +1,7 @@
 # Terminal Bench 评测任务设计样本集
 
+[![verify](https://github.com/1ouxilisi/terminal-bench-eval-suite/actions/workflows/verify.yml/badge.svg)](https://github.com/1ouxilisi/terminal-bench-eval-suite/actions/workflows/verify.yml)
+
 两个可直接复跑、可自动判分的 Terminal / Coding Agent 评测任务包，用来展示 **AI 评测任务设计** 的完整工程链路：题面、Docker 环境、带 bug 仓库、黄金解法、可见测试、隐藏测试、防作弊判卷器与难度校准。
 
 > 这不是模型训练工程，而是“给 Coding Agent 出一套能自动判分的工程题”。
